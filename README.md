@@ -1,27 +1,27 @@
-# 🎮 Hangman Game (Python)
+# Hangman Game (Python)
 
 A text-based Hangman game implementation in Python where the computer selects a random word and the player guesses it letter by letter with strategic gameplay mechanics.
 
 ---
 
-## 👤 Author Details
+## Author Details
 
 | Field | Details |
 |-------|---------|
 | **Name** | Yoshithaa Sree G |
-| **PRN Number** | [250200248] |
-| **Section** | [3] |
+| **PRN Number** | 250200248 |
+| **Section** | 3 |
 | **Time Spent** | 3 days |
 
 ---
 
-## 📝 Assignment Details
+## Assignment Details
 
 This project implements a complete Hangman game as part of Problem Set 2 in a Computer Science coursework. The game features an interactive command-line interface with multiple difficulty modes, a warning system, and an intelligent hint system that suggests possible words based on current progress.
 
 ---
 
-## 🎯 Overview
+## Overview
 
 ### Game Concept
 Hangman is a classic word-guessing game where:
@@ -33,30 +33,30 @@ Hangman is a classic word-guessing game where:
 
 ### Game Modes
 
-#### 🎲 **Standard Hangman**
+#### **Standard Hangman**
 - Classic gameplay with scoring system
 - Warning system for invalid inputs
 - Direct guess feedback
 
-#### 💡 **Hangman with Hints**
+#### **Hangman with Hints**
 - All features of Standard Hangman
 - Use `*` to reveal possible word matches
 - Strategic hint usage to improve word prediction
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---------|-------------|
-| 🛡️ **Warning System** | 3 warnings for invalid inputs before losing guesses |
-| 🎯 **Guess Limit** | 6 guesses per game |
-| 🔤 **Vowel Penalty** | Incorrect vowel = -2 guesses |
-| 🔤 **Consonant Penalty** | Incorrect consonant = -1 guess |
-| 💡 **Hint System** | Use `*` to see all possible matching words |
-| 📊 **Score Calculation** | Score = Remaining Guesses × Unique Letters in Word |
-| 🔄 **Case Insensitive** | Accept both uppercase and lowercase input |
-| ⛔ **Error Handling** | Robust validation for invalid inputs and repeated guesses |
+| **Warning System** | 3 warnings for invalid inputs before losing guesses |
+| **Guess Limit** | 6 guesses per game |
+| **Vowel Penalty** | Incorrect vowel = -2 guesses |
+| **Consonant Penalty** | Incorrect consonant = -1 guess |
+| **Hint System** | Use `*` to see all possible matching words |
+| **Score Calculation** | Score = Remaining Guesses × Unique Letters in Word |
+| **Case Insensitive** | Accept both uppercase and lowercase input |
+| **Error Handling** | Robust validation for invalid inputs and repeated guesses |
 
 ---
 
@@ -70,7 +70,7 @@ Hangman is a classic word-guessing game where:
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Prerequisites
 ```
@@ -88,7 +88,7 @@ python hangman.py
 python hangman_trial.py
 ```
 
-**⚠️ Important:** Ensure `words.txt` is in the same folder as the Python script. The program uses:
+** Important:** Ensure `words.txt` is in the same folder as the Python script. The program uses:
 ```python
 file_path = os.path.join(os.path.dirname(__file__), "words.txt")
 ```
@@ -96,17 +96,17 @@ This automatically locates the word file relative to the script location.
 
 ---
 
-## 🎮 Game Rules
+## Game Rules
 
 ### Input Validation
-- ✅ Accept **only single letters** (a-z)
-- ❌ Reject numbers, special characters, or multiple letters
+- Accept **only single letters** (a-z)
+- Reject numbers, special characters, or multiple letters
 - Invalid inputs consume a **warning** (or 1 guess if warnings are exhausted)
 
 ### Guess Handling
-- 🚫 **Repeated Guesses:** Cannot guess the same letter twice - the game informs you and remains unchanged
-- ✅ **Correct Guesses:** All instances of the letter are revealed
-- ❌ **Wrong Guesses:** Deduct guesses based on letter type
+-  **Repeated Guesses:** Cannot guess the same letter twice - the game informs you and remains unchanged
+-  **Correct Guesses:** All instances of the letter are revealed
+-  **Wrong Guesses:** Deduct guesses based on letter type
 
 ### Penalty System
 - **Vowels (a, e, i, o, u):** Wrong guess = -2 guesses
@@ -114,8 +114,8 @@ This automatically locates the word file relative to the script location.
 - **Invalid Input:** Use 1 warning (if available) or -1 guess (if no warnings)
 
 ### Win/Loss Conditions
-- 🏆 **Win:** Guess all letters before running out of guesses
-- 😢 **Loss:** Reach 0 guesses without completing the word
+-  **Win:** Guess all letters before running out of guesses
+-  **Loss:** Reach 0 guesses without completing the word
 - Display secret word on game over
 
 ---
@@ -138,7 +138,7 @@ The hint system shows all words that match the current game state with:
 
 ---
 
-## ⚙️ Core Functions Reference
+## Core Functions Reference
 
 | Function | Parameters | Returns | Purpose |
 |----------|-----------|---------|---------|
@@ -152,9 +152,9 @@ The hint system shows all words that match the current game state with:
 
 ---
 
-## 🎲 Game Modes
+## Game Modes
 
-### 1️⃣ **Standard Hangman Mode**
+### 1️. **Standard Hangman Mode**
 ```python
 secret_word = choose_word(wordlist)
 hangman(secret_word)
@@ -164,7 +164,7 @@ hangman(secret_word)
 - Direct gameplay
 - Suitable for traditional Hangman experience
 
-### 2️⃣ **Hangman with Hints Mode**
+### 2️. **Hangman with Hints Mode**
 ```python
 secret_word = choose_word(wordlist)
 hangman_with_hints(secret_word)
@@ -176,7 +176,7 @@ hangman_with_hints(secret_word)
 
 ---
 
-## 🔮 Hint System Functions
+## Hint System Functions
 
 ### `match_with_gaps(my_word, other_word)`
 **Purpose:** Determines if a candidate word matches the current game state
@@ -200,7 +200,7 @@ Result: True (matches pattern)
 
 ---
 
-## 📋 Example Gameplay
+## Example Gameplay
 
 ### Sample Game Session - Standard Mode
 
@@ -250,7 +250,7 @@ Possible matches: python poodle praise ...
 
 ---
 
-## ⚠️ Error Handling
+## Error Handling
 
 ### Invalid Input Scenarios
 
@@ -289,7 +289,7 @@ file_path = os.path.join(os.path.dirname(__file__), "words.txt")
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 ```
 ✓ Python 3.x
@@ -303,28 +303,28 @@ file_path = os.path.join(os.path.dirname(__file__), "words.txt")
 
 ## 📌 Important Notes
 
-- 🔤 **Case Insensitivity:** Input `E` and `e` are treated identically
-- 📖 **Word Database:** All words in words.txt are lowercase
-- 💡 **Hints Only in Hint Mode:** `*` command is unavailable in standard mode
-- ⏱️ **Game Duration:** Average game takes 2-5 minutes
-- 🎲 **Word Randomization:** Different word each game session
+-  **Case Insensitivity:** Input `E` and `e` are treated identically
+-  **Word Database:** All words in words.txt are lowercase
+-  **Hints Only in Hint Mode:** `*` command is unavailable in standard mode
+-  **Game Duration:** Average game takes 2-5 minutes
+-  **Word Randomization:** Different word each game session
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 This project demonstrates:
-- 🔤 String manipulation and character checking
-- 🔄 Loop control and game state management
-- ✔️ Input validation and error handling
-- 📊 Algorithm design (pattern matching)
-- 📁 File I/O operations
-- 🛡️ Exception handling with os.path
-- 🎮 Interactive gameplay programming
+-  String manipulation and character checking
+-  Loop control and game state management
+-  Input validation and error handling
+-  Algorithm design (pattern matching)
+-  File I/O operations
+-  Exception handling with os.path
+-  Interactive gameplay programming
 
 ---
 
-## 🤝 Collaborators
+##  Collaborators
 
 None
 
